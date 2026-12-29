@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>de.colorcube.lumaview</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>LumaView</name>
+  <summary>Colour-managed image viewer for KDE Plasma on Wayland</summary>
+  <summary xml:lang="de">Farbverwalteter Bildbetrachter für KDE Plasma unter Wayland</summary>
+  <developer id="de.colorcube">
+    <name>René Fritz</name>
+  </developer>
+  <description>
+    <p>LumaView is a fast, read-only image viewer for KDE Plasma on Wayland that shows photos in their correct colours. It converts the embedded ICC profile or CICP tag in 16 bit with LittleCMS 2 and hands the result to KWin in a wide-gamut colour space, which KWin maps onto each monitor's profile.</p>
+    <p xml:lang="de">LumaView ist ein schneller, rein lesender Bildbetrachter für KDE Plasma unter Wayland, der Fotos in ihren richtigen Farben zeigt. Er rechnet das eingebettete ICC-Profil oder die CICP-Angabe in 16 Bit mit LittleCMS 2 um und gibt das Ergebnis KWin in einem großen Farbraum, den KWin auf das Profil jedes Monitors abbildet.</p>
+    <p>It opens AVIF and JPEG XL, 16-bit TIFF and PNG, JPEG, WebP, BMP, GIF and QOI, shows a single image, a filmstrip or a folder as tile grid, and leaves camera RAW files out.</p>
+    <p xml:lang="de">Es öffnet AVIF und JPEG XL, 16-Bit-TIFF und -PNG, JPEG, WebP, BMP, GIF und QOI, zeigt ein Einzelbild, einen Filmstreifen oder einen Ordner als Kacheln und lässt Kamera-RAW-Dateien aus.</p>
+  </description>
+  <launchable type="desktop-id">de.colorcube.lumaview.desktop</launchable>
+  <url type="homepage">https://github.com/colorcube/lumaview</url>
+  <url type="bugtracker">https://github.com/colorcube/lumaview/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Single image</caption>
+      <image>https://raw.githubusercontent.com/colorcube/lumaview/main/docs/images/lumaview-single.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Single image with filmstrip</caption>
+      <image>https://raw.githubusercontent.com/colorcube/lumaview/main/docs/images/lumaview-filmstrip.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Folder as tile grid</caption>
+      <image>https://raw.githubusercontent.com/colorcube/lumaview/main/docs/images/lumaview-grid.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.1.0" date="2026-12-30"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

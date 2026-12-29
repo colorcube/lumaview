@@ -1,0 +1,11 @@
+/target/
+/site/
+/assets/
+*.prn
+*.tif
+*.tiff
+*.swp
+.DS_Store
+/build/
+/dist/
+/build-pkg*/

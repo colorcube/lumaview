@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=LumaView
+GenericName=Color-Managed Image Viewer
+GenericName[de]=Farbverwalteter Bildbetrachter
+Comment=Fast KDE Plasma / Wayland image viewer with 16-bit color management (AVIF, JPEG XL, TIFF, PNG, JPEG, WebP)
+Comment[de]=Schneller KDE-Plasma-/Wayland-Bildbetrachter mit 16-Bit-Farbmanagement (AVIF, JPEG XL, TIFF, PNG, JPEG, WebP)
+Exec=lumaview %F
+Icon=de.colorcube.lumaview
+Terminal=false
+Categories=Graphics;Viewer;Photography;KDE;Qt;
+MimeType=image/avif;image/jxl;image/jpeg;image/png;image/tiff;image/webp;image/bmp;image/gif;image/qoi;
+StartupWMClass=lumaview
+X-KDE-StartupNotify=true

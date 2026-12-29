@@ -1,0 +1,24 @@
+[package]
+name = "lumaview-codecs"
+description = "Pure-Rust image decoders (AVIF, JPEG XL, JPEG, PNG, TIFF, WebP, BMP, GIF, QOI), ICC/CICP extraction, EXIF orientation, and strict RAW exclusion"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+lumaview-cms = { workspace = true }
+image = { workspace = true }
+kamadak-exif = { workspace = true }
+zenavif = { workspace = true }
+jxl-oxide = { workspace = true }
+rayon = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }
+png = { workspace = true }

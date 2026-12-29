@@ -1,0 +1,272 @@
+# German translation catalog for LumaView (KF6::I18n).
+msgid ""
+msgstr ""
+"Project-Id-Version: lumaview 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/colorcube/lumaview/issues\n"
+"POT-Creation-Date: 2026-12-21 12:30+0100\n"
+"PO-Revision-Date: 2026-12-21 12:30+0100\n"
+"Last-Translator: LumaView Contributors\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "LumaView"
+msgstr "LumaView"
+
+msgid "Fast, color-managed image viewer for KDE Plasma on Wayland"
+msgstr "Schneller, farbverwalteter Bildbetrachter für KDE Plasma auf Wayland"
+
+msgid "Copyright © 2026 LumaView Contributors"
+msgstr "Copyright © 2026 LumaView-Mitwirkende"
+
+msgid "Supports AVIF, JPEG XL, 16-bit TIFF/PNG, JPEG, WebP, BMP, GIF, and QOI with embedded ICC/CICP profiles via liblcms2 and wp_color_manager_v1. Strictly read-only; camera RAW files are excluded."
+msgstr "Unterstützt AVIF, JPEG XL, 16-Bit-TIFF/PNG, JPEG, WebP, BMP, GIF und QOI mit eingebetteten ICC-/CICP-Profilen über liblcms2 und wp_color_manager_v1. Rein lesend; Kamera-RAW-Dateien sind ausgeschlossen."
+
+msgid "Architecture & Development"
+msgstr "Architektur & Entwicklung"
+
+msgid "Image file or folder to open immediately."
+msgstr "Bilddatei oder Ordner zum sofortigen Öffnen."
+
+msgid "Open an image (Ctrl+O) or a folder (Ctrl+Shift+O), or drag files here.\nSupported: AVIF, JPEG XL, JPEG, PNG, TIFF, WebP, BMP, GIF, QOI (no RAW)."
+msgstr "Öffnen Sie ein Bild (Strg+O) oder einen Ordner (Strg+Umschalt+O), oder ziehen Sie Dateien hierher.\nUnterstützt: AVIF, JPEG XL, JPEG, PNG, TIFF, WebP, BMP, GIF, QOI (ohne RAW)."
+
+msgid "&File"
+msgstr "&Datei"
+
+msgid "&Open Image…"
+msgstr "Bild &öffnen…"
+
+msgid "Open Image"
+msgstr "Bild öffnen"
+
+msgid "Open &Folder…"
+msgstr "&Ordner öffnen…"
+
+msgid "Open Folder"
+msgstr "Ordner öffnen"
+
+msgid "Open &Recent"
+msgstr "&Zuletzt geöffnet"
+
+msgid "(No recent items)"
+msgstr "(Keine zuletzt geöffneten Einträge)"
+
+msgid "Image &Information…"
+msgstr "Bild&informationen…"
+
+msgid "Image Information"
+msgstr "Bildinformationen"
+
+msgid "No image is currently open."
+msgstr "Derzeit ist kein Bild geöffnet."
+
+msgid "&Quit"
+msgstr "&Beenden"
+
+msgid "&View"
+msgstr "&Ansicht"
+
+msgid "&Single Image"
+msgstr "&Einzelbild"
+
+msgid "Single Image"
+msgstr "Einzelbild"
+
+msgid "Single Image and &Filmstrip"
+msgstr "Einzelbild und &Filmstreifen"
+
+msgid "Single Image and Filmstrip"
+msgstr "Einzelbild und Filmstreifen"
+
+msgid "Folder as &Tile Grid"
+msgstr "Verzeichnis als &Kachelansicht"
+
+msgid "Folder as Tile Grid"
+msgstr "Verzeichnis als Kachelansicht"
+
+msgid "Zoom &In"
+msgstr "Ver&größern"
+
+msgid "Zoom &Out"
+msgstr "Ver&kleinern"
+
+msgid "&Fit to Window"
+msgstr "An &Fenster anpassen"
+
+msgid "&Actual Size (100%)"
+msgstr "&Originalgröße (100 %)"
+
+msgid "&Previous Image"
+msgstr "&Vorheriges Bild"
+
+msgid "&Next Image"
+msgstr "&Nächstes Bild"
+
+msgid "F&ull Screen Mode"
+msgstr "&Vollbildmodus"
+
+msgid "Show &Statusbar"
+msgstr "&Statusleiste anzeigen"
+
+msgid "&Settings"
+msgstr "&Einstellungen"
+
+msgid "&Theme"
+msgstr "&Theme"
+
+msgid "System Default (KDE Plasma)"
+msgstr "Systemstandard (KDE Plasma)"
+
+msgid "&Background Color"
+msgstr "&Hintergrundfarbe"
+
+msgid "Follow Theme"
+msgstr "Vom Theme übernehmen"
+
+msgid "Studio Dark Gray (#191919)"
+msgstr "Dunkelgrau Studio (#191919)"
+
+msgid "Medium Dark Gray (#282828)"
+msgstr "Mittelgrau (#282828)"
+
+msgid "Neutral Gray 50% (#777777)"
+msgstr "Neutralgrau 50 % (#777777)"
+
+msgid "Pure Black (#000000)"
+msgstr "Tiefschwarz (#000000)"
+
+msgid "Pure White (#FFFFFF)"
+msgstr "Reinweiß (#FFFFFF)"
+
+msgid "&Custom Color…"
+msgstr "&Eigene Farbe…"
+
+msgid "Custom Color"
+msgstr "Eigene Farbe"
+
+msgid "Choose Background Color"
+msgstr "Hintergrundfarbe wählen"
+
+msgid "&Configure LumaView…"
+msgstr "LumaView &einrichten…"
+
+msgid "Configure LumaView"
+msgstr "LumaView einrichten"
+
+msgid "Appearance"
+msgstr "Erscheinungsbild"
+
+msgid "Theme:"
+msgstr "Theme:"
+
+msgid "Canvas Background:"
+msgstr "Hintergrundfarbe:"
+
+msgid "Viewing"
+msgstr "Ansicht"
+
+msgid "Startup View Mode:"
+msgstr "Start-Ansichtsmodus:"
+
+msgid "Default Tile Size:"
+msgstr "Standard-Kachelgröße:"
+
+msgid "Enlarge small images to fit window"
+msgstr "Kleine Bilder an Fenstergröße hochskalieren"
+
+msgid "Clear Thumbnail Cache"
+msgstr "Vorschaubild-Cache leeren"
+
+msgid "Cache:"
+msgstr "Cache:"
+
+msgid "Cache Cleared"
+msgstr "Cache geleert"
+
+msgid "Note: Monitor color profiles are handled automatically by KWin via Wayland wp_color_manager_v1. LumaView transforms embedded image profiles in 16-bit precision via liblcms2 before handing them to KWin."
+msgstr "Hinweis: Monitor-Farbprofile werden automatisch von KWin über Wayland wp_color_manager_v1 verwaltet. LumaView transformiert eingebettete Bildprofile in 16-Bit-Präzision über liblcms2, bevor sie an KWin übergeben werden."
+
+msgid "&Help"
+msgstr "&Hilfe"
+
+msgid "&Keyboard Shortcuts…"
+msgstr "&Tastenkürzel…"
+
+msgid "&Color Management && Wayland Status…"
+msgstr "&Farbmanagement- && Wayland-Status…"
+
+msgid "Color Management & Wayland Status"
+msgstr "Farbmanagement- & Wayland-Status"
+
+msgid "&About LumaView"
+msgstr "&Über LumaView"
+
+msgid "About &KDE"
+msgstr "Über &KDE"
+
+msgid "Supported Images (*.avif *.jxl *.jpg *.jpeg *.png *.tif *.tiff *.webp *.bmp *.gif *.qoi);;AVIF Images (*.avif);;JPEG XL Images (*.jxl);;TIFF Images (*.tif *.tiff);;PNG Images (*.png);;JPEG Images (*.jpg *.jpeg);;WebP Images (*.webp)"
+msgstr "Unterstützte Bilder (*.avif *.jxl *.jpg *.jpeg *.png *.tif *.tiff *.webp *.bmp *.gif *.qoi);;AVIF-Bilder (*.avif);;JPEG-XL-Bilder (*.jxl);;TIFF-Bilder (*.tif *.tiff);;PNG-Bilder (*.png);;JPEG-Bilder (*.jpg *.jpeg);;WebP-Bilder (*.webp)"
+
+msgid "File or folder does not exist:\n%1"
+msgstr "Datei oder Ordner existiert nicht:\n%1"
+
+msgid "Cannot Open Image"
+msgstr "Bild kann nicht geöffnet werden"
+
+msgid "Camera RAW files are not supported by LumaView."
+msgstr "Kamera-RAW-Dateien werden von LumaView nicht unterstützt."
+
+msgid "This image format is not supported by LumaView."
+msgstr "Dieses Bildformat wird von LumaView nicht unterstützt."
+
+msgid "Could not read the image file."
+msgstr "Die Bilddatei konnte nicht gelesen werden."
+
+msgid "Failed to decode the image file."
+msgstr "Die Bilddatei konnte nicht dekodiert werden."
+
+msgid "%1% (Fit)"
+msgstr "%1 % (Einpassen)"
+
+msgid "Loading image…"
+msgstr "Bild wird geladen…"
+
+msgid "Ready"
+msgstr "Bereit"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nein"
+
+msgid "No (X11 / Fallback)"
+msgstr "Nein (X11 / Rückfall)"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Unavailable"
+msgstr "Nicht verfügbar"
+
+msgid "(None)"
+msgstr "(Keines)"
+
+msgid "<b>File:</b> %1<br><b>Format:</b> %2<br><b>Dimensions:</b> %3 × %4 px<br><b>Bit Depth:</b> %5 bit/channel<br><b>Alpha Channel:</b> %6<br><b>File Size:</b> %7<br><b>Embedded Profile:</b> %8<br><b>KWin Handoff Space:</b> %9"
+msgstr "<b>Datei:</b> %1<br><b>Format:</b> %2<br><b>Abmessungen:</b> %3 × %4 px<br><b>Farbtiefe:</b> %5 Bit/Kanal<br><b>Alphakanal:</b> %6<br><b>Dateigröße:</b> %7<br><b>Eingebettetes Profil:</b> %8<br><b>KWin-Übergabefarbraum:</b> %9"
+
+msgid "<br><b>Camera:</b> %1"
+msgstr "<br><b>Kamera:</b> %1"
+
+msgid "<br><b>Exposure:</b> %1"
+msgstr "<br><b>Belichtung:</b> %1"
+
+msgid "<b>Color Management Pipeline</b><br><br><b>Wayland Session:</b> %1<br><b>wp_color_manager_v1:</b> %2<br><b>Parametric Color Spaces:</b> %3<br><b>Supported Primaries:</b> Display P3: %4 · Adobe RGB: %5 · BT.2020: %6<br><b>Detected Output Gamut:</b> %7<br><b>Monitor ICC Profile Managed by KWin:</b> %8<br><b>Outputs Found:</b> %9<br><br><b>Active OpenGL Surface Bits/Channel:</b> %10 bit (texture: GL_RGBA16)<br><b>Active Handoff Space:</b> %11<br><b>Active Image Source Profile:</b> %12<br><br><i>LumaView transforms embedded ICC/CICP profiles in 16-bit precision via liblcms2 into the handoff space above. KWin applies each monitor's ICC profile automatically.</i>"
+msgstr "<b>Farbmanagement-Pipeline</b><br><br><b>Wayland-Sitzung:</b> %1<br><b>wp_color_manager_v1:</b> %2<br><b>Parametrische Farbräume:</b> %3<br><b>Unterstützte Primärfarben:</b> Display P3: %4 · Adobe RGB: %5 · BT.2020: %6<br><b>Erkannter Monitor-Gamut:</b> %7<br><b>Monitor-ICC-Profil durch KWin verwaltet:</b> %8<br><b>Gefundene Bildschirme:</b> %9<br><br><b>Aktive OpenGL-Surface Bittiefe/Kanal:</b> %10 Bit (Textur: GL_RGBA16)<br><b>Aktiver Übergabefarbraum:</b> %11<br><b>Quellprofil des aktiven Bildes:</b> %12<br><br><i>LumaView transformiert eingebettete ICC-/CICP-Profile in 16-Bit-Präzision über liblcms2 in den oben genannten Übergabefarbraum. KWin wendet das jeweilige Monitor-ICC-Profil automatisch an.</i>"

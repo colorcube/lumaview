@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="de.colorcube.lumaview.svg">icons/de.colorcube.lumaview.svg</file>
+    </qresource>
+</RCC>

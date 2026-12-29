@@ -1,0 +1,63 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/cms",
+    "crates/codecs",
+    "crates/catalog",
+    "crates/session",
+    "crates/ffi",
+    "apps/lumaview-cli",
+]
+default-members = [
+    "crates/cms",
+    "crates/codecs",
+    "crates/catalog",
+    "crates/session",
+    "crates/ffi",
+    "apps/lumaview-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+rust-version = "1.93"
+repository = "https://github.com/colorcube/lumaview"
+
+[workspace.dependencies]
+lumaview-cms = { path = "crates/cms" }
+lumaview-codecs = { path = "crates/codecs" }
+lumaview-catalog = { path = "crates/catalog" }
+lumaview-session = { path = "crates/session" }
+
+thiserror = "2"
+rayon = "1"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "tiff", "webp", "bmp", "gif", "qoi"] }
+png = "0.18"
+kamadak-exif = "0.6"
+zenavif = "0.1"
+jxl-oxide = { version = "0.12", default-features = false, features = ["rayon"] }
+clap = { version = "4", features = ["derive"] }
+libc = "0.2"
+wayland-client = "0.31"
+wayland-protocols = { version = "0.32", features = ["client", "staging"] }
+tempfile = "3"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

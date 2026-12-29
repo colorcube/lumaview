@@ -1,0 +1,28 @@
+[package]
+name = "lumaview-ffi"
+description = "Panic-safe C ABI bridge between the Rust LumaView engine and the native KDE Frameworks 6 / Qt6 shell"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[lib]
+crate-type = ["staticlib", "rlib"]
+
+[lints.rust]
+unsafe_code = "allow"
+
+[lints.clippy]
+dbg_macro = "warn"
+not_unsafe_ptr_arg_deref = "allow"
+
+[dependencies]
+lumaview-cms = { workspace = true }
+lumaview-codecs = { workspace = true }
+lumaview-catalog = { workspace = true }
+lumaview-session = { workspace = true }
+libc = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }
