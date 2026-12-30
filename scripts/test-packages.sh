@@ -2,13 +2,18 @@
 # Installs the packages from dist/ into fresh containers of each supported distribution with its
 # own package manager (so every dependency must resolve) and starts the installed programs
 # (lumaview --version offscreen, lumaview-cli --help). Usage: scripts/test-packages.sh [distro...]
-#   distros: debian:13 ubuntu:26.04 fedora:44 fedora:45 opensuse/tumbleweed (default: all)
+#   distros: debian:13 ubuntu:26.04 fedora:44 fedora:45 opensuse/tumbleweed (default: all;
+#   openSUSE only on x86_64: its Qt for ARM is built for OpenGL ES, and the image area needs
+#   desktop OpenGL 3.3)
 set -uo pipefail
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DIST_DIR="${DIST_DIR:-${PROJECT_DIR}/dist}"
 ENGINE="${ENGINE:-$(command -v podman || command -v docker)}"
 DISTROS=("$@")
-((${#DISTROS[@]})) || DISTROS=(debian:13 ubuntu:26.04 fedora:44 fedora:45 opensuse/tumbleweed)
+if ((${#DISTROS[@]} == 0)); then
+    DISTROS=(debian:13 ubuntu:26.04 fedora:44 fedora:45)
+    [[ "$(uname -m)" == x86_64 ]] && DISTROS+=(opensuse/tumbleweed)
+fi
 case "$(uname -m)" in
     x86_64) DEB_ARCH=amd64 RPM_ARCH=x86_64 ;;
     aarch64) DEB_ARCH=arm64 RPM_ARCH=aarch64 ;;

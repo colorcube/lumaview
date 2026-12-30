@@ -13,4 +13,4 @@ First public release.
 - KDE colour schemes including the Luma schemes *Luma Pro* and *Luma Studio*. The menu bar follows a scheme change at once.
 - English and German.
 - `lumaview-cli` for image information, folder scan, benchmark, colour-managed PNG preview and Wayland diagnostics.
-- Packages (`.rpm`, `.deb`, x86_64 and aarch64) for Debian 13, Ubuntu 26.04, Fedora 44/45 and openSUSE Tumbleweed.
+- Packages (`.rpm`, `.deb`, x86_64 and aarch64) for Debian 13, Ubuntu 26.04, Fedora 44/45 and openSUSE Tumbleweed (x86_64 only: openSUSE's Qt for ARM is built for OpenGL ES).

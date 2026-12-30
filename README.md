@@ -75,7 +75,7 @@ KelvinCal gives your monitor the right profile and LumaView shows your photos wi
 
 ## Installation
 
-**Packages:** each [release](https://github.com/colorcube/lumaview/releases) has one `.rpm` and one `.deb`, for x86_64 and aarch64. They are built on Debian 13. They are tested on Debian 13, Ubuntu 26.04, Fedora 44 and 45, and openSUSE Tumbleweed.
+**Packages:** each [release](https://github.com/colorcube/lumaview/releases) has one `.rpm` and one `.deb`, for x86_64 and aarch64. They are built on Debian 13. They are tested on Debian 13, Ubuntu 26.04, Fedora 44 and 45, and openSUSE Tumbleweed. On openSUSE only x86_64 works: its Qt for ARM is built for OpenGL ES, and the image area needs desktop OpenGL 3.3.
 
 ```bash
 sudo dnf install ./lumaview-*.x86_64.rpm          # Fedora
