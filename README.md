@@ -96,8 +96,6 @@ sudo apt install ./lumaview_*_amd64.deb           # Debian, Ubuntu
 ./scripts/uninstall-local.sh
 ```
 
-Plasma may still show an old icon after installing; see [the KDE icon cache](#the-kde-icon-cache).
-
 ## Development
 
 ```bash
@@ -120,16 +118,6 @@ cmake -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build -j
   - `scripts/test-packages.sh` installs them on each supported distribution.
 - **Screenshots:** `LUMAVIEW_SNAPSHOT=<dir> LUMAVIEW_SNAPSHOT_VIEW=single|filmstrip|grid lumaview <image>` saves `window.png` and quits. Use a separate `XDG_CONFIG_HOME`, since the settings are saved as usual.
 - **Colour schemes:** the `.colors` files in `qt-shell/resources/color-schemes` are copies of LumaPrint's generated Luma colour schemes.
-
-### The KDE icon cache
-
-Plasma keeps rendered icons in `~/.cache/icon-cache.kcache`. To make it pick up a changed application icon:
-
-```bash
-rm ~/.cache/icon-cache.kcache
-kbuildsycoca6 --noincremental
-systemctl --user restart plasma-plasmashell
-```
 
 ## License
 

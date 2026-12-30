@@ -96,18 +96,6 @@ sudo apt install ./lumaview_*_amd64.deb           # Debian, Ubuntu
 ./scripts/uninstall-local.sh
 ```
 
-Zeigt Plasma nach der Installation noch ein altes Icon, siehe [den KDE-Icon-Cache](#der-kde-icon-cache).
-
-### Der KDE-Icon-Cache
-
-Plasma speichert gezeichnete Icons in `~/.cache/icon-cache.kcache`. So übernimmt es ein geändertes Programm-Icon:
-
-```bash
-rm ~/.cache/icon-cache.kcache
-kbuildsycoca6 --noincremental
-systemctl --user restart plasma-plasmashell
-```
-
 ## Lizenz
 
 GPL-3.0-or-later
