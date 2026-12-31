@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds the release packages in a Debian 13 container (podman or docker), like the release
 # workflow does. Packages land in dist/. Arguments are passed on as environment, e.g.
-#   scripts/build-packages-container.sh LUMAVIEW_MAINTAINER="Name <address>"
+#   scripts/build-packages-container.sh MAINTAINER="Name <address>"
 set -euo pipefail
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 ENGINE="${ENGINE:-$(command -v podman || command -v docker)}"

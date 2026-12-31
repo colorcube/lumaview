@@ -3,7 +3,7 @@
 # openSUSE), installs them on every supported distribution and, for a version tag, publishes them
 # as a GitHub release. Run manually to get the packages as build artifacts without a release.
 #
-# Optional repository variable LUMAVIEW_MAINTAINER: "Name <address>" for the package metadata.
+# Optional repository variable MAINTAINER: "Name <address>" for the package metadata.
 name: Packages
 
 on:
@@ -38,7 +38,7 @@ jobs:
           key: debian13-${{ matrix.arch }}
       - name: Build packages
         env:
-          LUMAVIEW_MAINTAINER: ${{ vars.LUMAVIEW_MAINTAINER }}
+          MAINTAINER: ${{ vars.MAINTAINER }}
         run: scripts/build-packages.sh
       - uses: actions/upload-artifact@v7
         with:
